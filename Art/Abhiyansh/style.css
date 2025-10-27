@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #111; /* dark background for neon effect */
+}
+canvas {
+  display: block;
+}
+
